@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-11-27",
+  "exporteLe": "2026-11-28",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1683,
+   "articles": 1691,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1683,
+   "articles": 1691,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,144 @@
   }
  ],
  "articles": [
+  {
+   "id": "426cf61fb4e7811cbf31e98256195288",
+   "titre": "A màghjina - U trenu sott'à l'arcubalenu",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-28",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-U-trenu-sott-a-l-arcubalenu_a93911.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "425cf61fb4e78114b330e715b2a2133b",
+   "titre": "Orientations budgétaires 2027 : investir pour la Corse de demain",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-11-27",
+   "lien": "https://www.isula.corsica/Orientations-budgetaires-2027-investir-pour-la-Corse-de-demain_a6254.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "425cf61fb4e781dfbf06d3de882e18b2",
+   "titre": "Forêts privées en Corse : le désordre foncier, un frein à la gestion et à la valorisation d’un patrimoine naturel",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-27",
+   "lien": "https://www.corsenetinfos.corsica/Forets-privees-en-Corse-le-desordre-foncier-un-frein-a-la-gestion-et-a-la-valorisation-d-un-patrimoine-naturel_a93904.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781f9aa39e51b64e4581c",
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "425cf61fb4e7819f92fcf858ff5e2561",
+   "titre": "En Corse, l’Afpa veut donner envie aux jeunes de se tourner vers les métiers de la restauration",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-27",
+   "lien": "https://www.corsenetinfos.corsica/En-Corse-l-Afpa-veut-donner-envie-aux-jeunes-de-se-tourner-vers-les-metiers-de-la-restauration_a93907.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78138a9a5d5b1753c6f53"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "425cf61fb4e781139583d34b68b69b3e",
+   "titre": "Le vin corse à travers les siècles au cœur d'un colloque à Bastia",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-27",
+   "lien": "https://www.corsenetinfos.corsica/Le-vin-corse-a-travers-les-siecles-au-coeur-d-un-colloque-a-Bastia_a93908.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "425cf61fb4e7811f991bf12605594d8d",
+   "titre": "Deux sociétés nautiques condamnées à des amendes après la noyade d'un skipper au large d'Ajaccio",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-27",
+   "lien": "https://www.corsenetinfos.corsica/Deux-societes-nautiques-condamnees-a-des-amendes-apres-la-noyade-d-un-skipper-au-large-d-Ajaccio_a93901.html",
+   "genre": "",
+   "rubrique": "Faits divers",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "425cf61fb4e78149b4c6f2e130ecc574",
+   "titre": "Orientations budgétaires : L’Exécutif corse maintient ses investissements structurants",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-27",
+   "lien": "https://www.corsenetinfos.corsica/Orientations-budgetaires-L-Executif-corse-maintient-ses-investissements-structurants_a93912.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "425cf61fb4e781da8b1dec55826fb068",
+   "titre": "« Après neuf ans d’exil, le retour de Carles Puigdemont salué par le mouvement national »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-11-27",
+   "lien": "https://www.corsicainfurmazione.org/2031293/apres-neuf-ans-dexil-le-retour-de-carles-puigdemont-salue-par-le-mouvement-national/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "425cf61fb4e7817f87dff3f378db422d",
    "titre": "« La rupture entre les deux FLNC devient officielle à Borgu » – Tempi fà, Tempi d’Oghje",
