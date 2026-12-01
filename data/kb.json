@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-11-30",
+  "exporteLe": "2026-12-01",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1704,
+   "articles": 1709,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1704,
+   "articles": 1709,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,93 @@
   }
  ],
  "articles": [
+  {
+   "id": "429cf61fb4e78138ac5ecb9c93e68f7a",
+   "titre": "A màghjina - I Sanguinari à u tramontu.",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-01",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-I-Sanguinari-a-u-tramontu_a93951.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7819582ecdd75c34ddd42"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "429cf61fb4e781478a08f4d1f559dfd5",
+   "titre": "« Core in Fronte salue les résultats des partis indépendantistes et nationalistes en Espagne »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-11-30",
+   "lien": "https://www.corsicainfurmazione.org/2031371/core-in-fronte-salue-les-resultats-des-partis-independantistes-et-nationalistes-en-espagne/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "429cf61fb4e781f4abcef3ef27daae9d",
+   "titre": "Le « Grand Tour » d’Édouard Philippe passe par Ajaccio ce jeudi 3 décembre",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-30",
+   "lien": "https://www.corsenetinfos.corsica/Le-Grand-Tour-d-Edouard-Philippe-passe-par-Ajaccio-ce-jeudi-3-decembre_a93944.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "429cf61fb4e78121bd0acc11758a432b",
+   "titre": "Salaires, pouvoir d’achat et services publics : la CGT de Haute Corse appelle au rassemblement",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-30",
+   "lien": "https://www.corsenetinfos.corsica/Salaires-pouvoir-d-achat-et-services-publics-la-CGT-de-Haute-Corse-appelle-au-rassemblement_a93934.html",
+   "genre": "",
+   "rubrique": "Social",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "429cf61fb4e7819abbe0f1f298925f67",
+   "titre": "L’historien Michel Vergé-Franceschi fait don de ses archives familiales à la Collectivité de Corse",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-11-30",
+   "lien": "https://www.corsenetinfos.corsica/L-historien-Michel-Verge-Franceschi-fait-don-de-ses-archives-familiales-a-la-Collectivite-de-Corse_a93949.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "428cf61fb4e781408488c31993e96dc9",
    "titre": "L'historien Michel Vergé-Franceschi fait don d'un ensemble remarquable d'archives familiales à la Collectivité de Corse",
