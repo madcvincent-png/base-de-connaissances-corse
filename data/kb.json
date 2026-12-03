@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-01",
+  "exporteLe": "2026-12-03",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1709,
+   "articles": 1716,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1709,
+   "articles": 1716,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,125 @@
   }
  ],
  "articles": [
+  {
+   "id": "42acf61fb4e7810489c0f7c1c2cb26c3",
+   "titre": "Sviluppu di u trasportu ferruviariu isulanu : scontra tra a Banca Europea d’Investimentu è a Cullettività di Corsica",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-01",
+   "lien": "https://www.isula.corsica/Sviluppu-di-u-trasportu-ferruviariu-isulanu-scontra-tra-a-Banca-Europea-d-Investimentu-e-a-Cullettivita-di-Corsica_a6383.html",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78139b400cca70d44ea06",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42acf61fb4e78196b734fd39328a4f62",
+   "titre": "Depuis Bastia, les syndicats réclament des salaires à la hauteur du coût de la vie",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-01",
+   "lien": "https://www.corsenetinfos.corsica/Depuis-Bastia-les-syndicats-reclament-des-salaires-a-la-hauteur-du-cout-de-la-vie_a93954.html",
+   "genre": "",
+   "rubrique": "Social",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42acf61fb4e7810083eff15c9ec9776f",
+   "titre": "Paul-André Colombani : « Nous proposons des solutions pour réduire durablement le prix de l’essence en Corse »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-01",
+   "lien": "https://www.corsenetinfos.corsica/Paul-Andre-Colombani-Nous-proposons-des-solutions-pour-reduire-durablement-le-prix-de-l-essence-en-Corse_a93960.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42acf61fb4e781909154ff03c02fb6c2",
+   "titre": "Storia Viva - Radio RCF Corsica : Robert Colonna d'Istria en conférence ce jeud-",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-01",
+   "lien": "https://www.corsenetinfos.corsica/notes/Storia-Viva-Radio-RCF-Corsica-Robert-Colonna-d-Istria-en-conference-ce-jeud_b98858557.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42acf61fb4e781e0b018f92510f2bfb6",
+   "titre": "Plusieurs femmes accusent un médecin porto-vecchiais d’agression sexuelle",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-01",
+   "lien": "https://www.corsenetinfos.corsica/Plusieurs-femmes-accusent-un-medecin-porto-vecchiais-d-agression-sexuelle_a93969.html",
+   "genre": "",
+   "rubrique": "Faits divers",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42acf61fb4e781c98ec7e50d9257543c",
+   "titre": "À Ajaccio, les élèves de Saint-Joseph font vivre l’esprit de solidarité de la Sant’Andria",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-01",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-les-eleves-de-Saint-Joseph-font-vivre-l-esprit-de-solidarite-de-la-Sant-Andria_a93971.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42acf61fb4e781559de3c5b1c14bd982",
+   "titre": "Biguglia : un accident de la circulation provoque un suraccident sur la RT 11",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-01",
+   "lien": "https://www.corsenetinfos.corsica/Biguglia-un-accident-de-la-circulation-provoque-un-suraccident-sur-la-RT-11_a93975.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2B037"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "429cf61fb4e78138ac5ecb9c93e68f7a",
    "titre": "A màghjina - I Sanguinari à u tramontu.",
