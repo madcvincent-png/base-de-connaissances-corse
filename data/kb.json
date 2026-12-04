@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-03",
+  "exporteLe": "2026-12-04",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1716,
+   "articles": 1724,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1716,
+   "articles": 1724,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,154 @@
   }
  ],
  "articles": [
+  {
+   "id": "42bcf61fb4e781c58b42fd54b0152f07",
+   "titre": "3e atelier consacré à l’accélération de la production et de la rénovation des logements en Corse, u 2 di dicembre di u 2026",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-02",
+   "lien": "https://www.isula.corsica/3e-atelier-consacre-a-l-acceleration-de-la-production-et-de-la-renovation-des-logements-en-Corse-u-2-di-dicembre-di-u_a6385.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289",
+    "3f4cf61fb4e781bcbac3d1de2b0d3a8d",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781bd8c96e541dcfb84df"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42bcf61fb4e781fca4f9ee71a90ca0b6",
+   "titre": "« Autonomie : Core in Fronte boycotte la réunion du 7 décembre à Paris »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-02",
+   "lien": "https://www.corsicainfurmazione.org/2031403/autonomie-core-in-fronte-boycotte-la-reunion-du-7-decembre-a-paris/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42bcf61fb4e7811f9db2c9bf4a596b2d",
+   "titre": "« Femu a Corsica interpelle Édouard Philippe sur l’autonomie et l’avenir politique de la Corse »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-02",
+   "lien": "https://www.corsicainfurmazione.org/2031418/femu-a-corsica-interpelle-edouard-philippe-sur-lautonomie-et-lavenir-politique-de-la-corse/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42bcf61fb4e781f5aaafcf3f1b7c5d6d",
+   "titre": "Corte - Restonica : l’opposition veut soumettre l’avenir de la vallée à un référendum local",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-02",
+   "lien": "https://www.corsenetinfos.corsica/Corte-Restonica-l-opposition-veut-soumettre-l-avenir-de-la-vallee-a-un-referendum-local_a93981.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [
+    "2B096"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e78138a9a5d5b1753c6f53"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42bcf61fb4e78127bde3efb7c963a7c2",
+   "titre": "Ajaccio : les vélos interdits sur la route territoriale entre la sortie de la ville et Pisciatello",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-02",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-les-velos-interdits-sur-la-route-territoriale-entre-la-sortie-de-la-ville-et-Pisciatello_a93987.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42bcf61fb4e78188b3f2c1d798172081",
+   "titre": "Michel Castellani : « Je propose six mesures pour lutter contre la vie chère en Corse »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-02",
+   "lien": "https://www.corsenetinfos.corsica/Michel-Castellani-Je-propose-six-mesures-pour-lutter-contre-la-vie-chere-en-Corse_a93989.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b8af33e06816708d9d",
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42bcf61fb4e781319eeac1c1ec99c9fa",
+   "titre": "Vie chère en Corse - Le Gouvernement s'engage à traduire plusieurs pistes du rapport Castellani en mesures concrètes",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-02",
+   "lien": "https://www.corsenetinfos.corsica/Vie-chere-en-Corse-Le-Gouvernement-s-engage-a-traduire-plusieurs-pistes-du-rapport-Castellani-en-mesures-concretes_a93994.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b8af33e06816708d9d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42bcf61fb4e781198414c3039ba6b08a",
+   "titre": "Femu a Corsica demande à Édouard Philippe de clarifier sa position sur l’autonomie de la Corse",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-02",
+   "lien": "https://www.corsenetinfos.corsica/Femu-a-Corsica-demande-a-Edouard-Philippe-de-clarifier-sa-position-sur-l-autonomie-de-la-Corse_a93996.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "42acf61fb4e7810489c0f7c1c2cb26c3",
    "titre": "Sviluppu di u trasportu ferruviariu isulanu : scontra tra a Banca Europea d’Investimentu è a Cullettività di Corsica",
