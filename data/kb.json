@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-04",
+  "exporteLe": "2026-12-05",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1724,
+   "articles": 1734,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1724,
+   "articles": 1734,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,186 @@
   }
  ],
  "articles": [
+  {
+   "id": "42ccf61fb4e78113938ecee3343aff41",
+   "titre": "Bastia : un « Natale per tutti » solidaire, commercial, culturel et familial",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-04",
+   "lien": "https://www.corsenetinfos.corsica/Bastia-un-Natale-per-tutti-solidaire-commercial-culturel-et-familial_a94021.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e781a1b976c2524db6691c",
+   "titre": "À Ajaccio, le marché de Noël a ouvert ses portes pour trois semaines de festivités",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-04",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-le-marche-de-Noel-a-ouvert-ses-portes-pour-trois-semaines-de-festivites_a94031.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e781aa9202f816e309b749",
+   "titre": "Ligue 3 – Quel SC Bastia à Fleury pour le retour de Printant ?",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-04",
+   "lien": "https://www.corsenetinfos.corsica/Ligue-3-Quel-SC-Bastia-a-Fleury-pour-le-retour-de-Printant_a94018.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7817e9ad3fbd6f955cce0"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e7814a971ec34c597a5d59",
+   "titre": "#Corse Rétrospective des Affiches « NATALE PER I PATRIOTTI » de @AssoSulidarita",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-04",
+   "lien": "https://www.corsicainfurmazione.org/1370758/corse-retrospective-des-affiches-natale-per-i-patriotti-de-sulidarita/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e781caa17be24acfa45576",
+   "titre": "Scontri di a Muntagna Corsa : 8e édition à Evisa les 3 et 4 décembre 2026",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-03",
+   "lien": "https://www.isula.corsica/Scontri-di-a-Muntagna-Corsa-8e-edition-a-Evisa-les-3-et-4-decembre-2026_a6379.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781bcbac3d1de2b0d3a8d",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e7819e8623c68530412cb5",
+   "titre": "Bastia - La route Royale fermée à la circulation de nuit jusqu’au 12 décembre",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-03",
+   "lien": "https://www.corsenetinfos.corsica/Bastia-La-route-Royale-fermee-a-la-circulation-de-nuit-jusqu-au-12-decembre_a94001.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e781e1bd68f549572101a5",
+   "titre": "Édouard Philippe : « Je suis en faveur d’un pouvoir normatif très large pour la Corse »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-03",
+   "lien": "https://www.corsenetinfos.corsica/Edouard-Philippe-Je-suis-en-faveur-d-un-pouvoir-normatif-tres-large-pour-la-Corse_a94009.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e7814eb628f3b7f40077e7",
+   "titre": "Pont de Bala : pour les Porto-Vecchiais enclavés, quelles échéances avant le retour à une vie normale ?",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-03",
+   "lien": "https://www.corsenetinfos.corsica/Pont-de-Bala-pour-les-Porto-Vecchiais-enclaves-quelles-echeances-avant-le-retour-a-une-vie-normale_a94010.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e781c5b88dee3f13d48a1e",
+   "titre": "L’OEHC reprend la gestion de l’eau potable du SIVOM du Cavu et entend faire baisser la facture des résidents à l’année",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-03",
+   "lien": "https://www.corsenetinfos.corsica/L-OEHC-reprend-la-gestion-de-l-eau-potable-du-SIVOM-du-Cavu-et-entend-faire-baisser-la-facture-des-residents-a-l-annee_a94013.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7811b9b00c32ea192b497"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ccf61fb4e78146863ded24c56718d8",
+   "titre": "À Ajaccio, la Ghjuventù Indipendentista fait entendre sa voix pendant le meeting d’Édouard Philippe",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-03",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-la-Ghjuventu-Indipendentista-fait-entendre-sa-voix-pendant-le-meeting-d-Edouard-Philippe_a94014.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "42bcf61fb4e781c58b42fd54b0152f07",
    "titre": "3e atelier consacré à l’accélération de la production et de la rénovation des logements en Corse, u 2 di dicembre di u 2026",
