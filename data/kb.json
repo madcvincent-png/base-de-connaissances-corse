@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-05",
+  "exporteLe": "2026-12-06",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1734,
+   "articles": 1744,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1734,
+   "articles": 1744,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,186 @@
   }
  ],
  "articles": [
+  {
+   "id": "42ecf61fb4e781788250cc5c123b7476",
+   "titre": "Présidentielle 2027 : le RN Corse ouvre la campagne de Marine Le Pen sur le thème de la santé",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-06",
+   "lien": "https://www.corsenetinfos.corsica/Presidentielle-2027-le-RN-Corse-ouvre-la-campagne-de-Marine-Le-Pen-sur-le-theme-de-la-sante_a94046.html",
+   "genre": "",
+   "rubrique": "Santé",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78136b475fe20239d08c7"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42ecf61fb4e781e6a0efd3d1283e64a4",
+   "titre": "Propriano - Avant-première de « « Le coassement de la méduse ».",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-06",
+   "lien": "https://www.corsenetinfos.corsica/notes/Propriano-Avant-premiere-de-Le-coassement-de-la-meduse_b98899407.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [
+    "2A249"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781a2bfddd6943b781194"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e781a8b710fdb0b4c2cf48",
+   "titre": "« Mimoria : quand le jeu vidéo devient un voyage au cœur de la mémoire corse » Sortie le 8 décembre – Festa di a Nazione",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-05",
+   "lien": "https://www.corsicainfurmazione.org/2031455/mimoria-quand-le-jeu-video-devient-un-voyage-au-coeur-de-la-memoire-corse-sortie-le-8-decembre-festa-di-a-nazione/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e781d09ceedc462ef69987",
+   "titre": "Ligue 3 - Le SC Bastia renversé à Fleury pour la première de Ghislain Printant (3-2)",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-05",
+   "lien": "https://www.corsenetinfos.corsica/Ligue-3-Le-SC-Bastia-renverse-a-Fleury-pour-la-premiere-de-Ghislain-Printant-3-2_a94041.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7817e9ad3fbd6f955cce0"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e781f885d2dd13fa338388",
+   "titre": "Hôpital d’Ajaccio : face aux urgences saturées, François Filoni réclame un conseil de surveillance exceptionnel",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-05",
+   "lien": "https://www.corsenetinfos.corsica/Hopital-d-Ajaccio-face-aux-urgences-saturees-Francois-Filoni-reclame-un-conseil-de-surveillance-exceptionnel_a94043.html",
+   "genre": "",
+   "rubrique": "Santé",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e78136b475fe20239d08c7"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e7810e900bf6d1a2d6dc9a",
+   "titre": "EN IMAGES - Spassighjata in Bastia - Régis Rico et Chloé François s’imposent",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-05",
+   "lien": "https://www.corsenetinfos.corsica/EN-IMAGES-Spassighjata-in-Bastia-Regis-Rico-et-Chloe-Francois-s-imposent_a94044.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e78138a9a5d5b1753c6f53"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e781a9a848e7a42e855bdd",
+   "titre": "Ajaccio - Conforté par les résultats de l’enquête publique sur sa ferme aquacole, Gloria Maris appelle à renouer le dialogue",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-05",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-Conforte-par-les-resultats-de-l-enquete-publique-sur-sa-ferme-aquacole-Gloria-Maris-appelle-a-renouer-le_a94037.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7819582ecdd75c34ddd42",
+    "3f4cf61fb4e781b7ae51fee0ad4274d3"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e78131a5b5f598abbd9e80",
+   "titre": "Quatresima edizione di u salone di l'orientazione \"E strade di l’avvene\", in Aiacciu è U Borgu",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-05",
+   "lien": "https://www.isula.corsica/Quatresima-edizione-di-u-salone-di-l-orientazione-E-strade-di-l-avvene--in-Aiacciu-e-U-Borgu_a6386.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e781a8ae08c6633361cadf",
+   "titre": "Haute-Corse : trois blessés dans trois accidents de la route au cours de la nuit",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-05",
+   "lien": "https://www.corsenetinfos.corsica/Haute-Corse-trois-blesses-dans-trois-accidents-de-la-route-au-cours-de-la-nuit_a94035.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "42dcf61fb4e78115ba16d2f1bcbc0c0a",
+   "titre": "Albertacce : un secours en montagne en cours près du refuge de Colga",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-05",
+   "lien": "https://www.corsenetinfos.corsica/Albertacce-un-secours-en-montagne-en-cours-pres-du-refuge-de-Colga_a94040.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2B007"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "42ccf61fb4e78113938ecee3343aff41",
    "titre": "Bastia : un « Natale per tutti » solidaire, commercial, culturel et familial",
