@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-07",
+  "exporteLe": "2026-12-08",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1749,
+   "articles": 1766,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1749,
+   "articles": 1766,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,313 @@
   }
  ],
  "articles": [
+  {
+   "id": "430cf61fb4e7817b8ffbc7d14d1e1942",
+   "titre": "« Autonomie : le PNC et Avanzemu actent l’échec du dialogue »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-08",
+   "lien": "https://www.corsicainfurmazione.org/2031481/autonomie-le-pnc-et-avanzemu-actent-lechec-du-dialogue/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781c9b7e7d7ff80f2c91f",
+   "titre": "« Bastia : bras de fer avec l’État sur le statut de résident »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-08",
+   "lien": "https://www.corsicainfurmazione.org/2031491/bastia-bras-de-fer-avec-letat-sur-le-statut-de-resident/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781a28454d8083d31bfd9",
+   "titre": "« Festa di a Nazione : Carrolaggi veut relancer l’unité du mouvement national »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-08",
+   "lien": "https://www.corsicainfurmazione.org/2031484/festa-di-a-nazione-carrolaggi-veut-relancer-lunite-du-mouvement-national/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781f3acfadc2b0cdd5115",
+   "titre": "A màghjina - Capu di Fenu, Capu di Fenu, u mare scatinatu",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-Capu-di-Fenu-Capu-di-Fenu-u-mare-scatinatu_a94075.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7819582ecdd75c34ddd42"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781c0a5e1dc4eae1c2b5c",
+   "titre": "8 décembre en Corse : l'histoire derrière A Festa di a Nazione",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/8-decembre-en-Corse-l-histoire-derriere-A-Festa-di-a-Nazione_a94012.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e7815fac7ec9935601c6fd",
+   "titre": "Ajaccio : un accident de la route provoque un important embouteillage sur le cours Napoléon",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-un-accident-de-la-route-provoque-un-important-embouteillage-sur-le-cours-Napoleon_a94076.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781f286c9c128cd6f1f87",
+   "titre": "François-Xavier Ceccoli, Jean-Jacques Panunzi et Jean-Martin Mondoloni: \"nous n'irons pas à l'Elysée\"",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/Francois-Xavier-Ceccoli-Jean-Jacques-Panunzi-et-Jean-Martin-Mondoloni-nous-n-irons-pas-a-l-Elysee_a94077.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781dabf02c10d56eb9581",
+   "titre": "EN IMAGES - Festa di a Nazione à a Cuncezziò di Bastia",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/EN-IMAGES-Festa-di-a-Nazione-a-a-Cuncezzio-di-Bastia_a94079.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781d99a38d1e7f4f417d3",
+   "titre": "L’Ottu di dicembre – « Festa di a Nazione – C’est affirmer l’existence de la Nation #Corse » – dedicata à #NataleLuciani",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-08",
+   "lien": "https://www.corsicainfurmazione.org/29590/corse-lottu-di-dicembre-festa-di-a-nazione-cest-affirmer-lexistence-de-la-nation-corse/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e7813d9974f14d0f16002e",
+   "titre": "À Lisula, cinq jours de fêtes pour célébrer le 8 décembre",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/A-Lisula-cinq-jours-de-fetes-pour-celebrer-le-8-decembre_a94055.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e78167bce9cf358de6879c",
+   "titre": "Ajaccio - Stéphane Sbraggia réaffirme sa volonté de voir la ferme aquacole de Gloria Maris quitter le site de la Parata",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-Stephane-Sbraggia-reaffirme-sa-volonte-de-voir-la-ferme-aquacole-de-Gloria-Maris-quitter-le-site-de-la-Parata_a94059.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2B202",
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7819582ecdd75c34ddd42",
+    "3f4cf61fb4e781b7ae51fee0ad4274d3"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e7818fab47e9cd2b5c4777",
+   "titre": "Bastia - Le tunnel fermé à la circulation de nuit jusqu’au mercredi 9 décembre",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/Bastia-Le-tunnel-ferme-a-la-circulation-de-nuit-jusqu-au-mercredi-9-decembre_a94061.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e7817bacf8e12e17758322",
+   "titre": "Election de Miss France - 27 ans après, Karine Colonna plonge dans ses souvenirs",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/Election-de-Miss-France-27-ans-apres-Karine-Colonna-plonge-dans-ses-souvenirs_a94065.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e7810782a4ce8955c9f1cf",
+   "titre": "À l’aéroport de Bastia, un nouvel espace de repos pour les patients contraints de se soigner sur le continent",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/A-l-aeroport-de-Bastia-un-nouvel-espace-de-repos-pour-les-patients-contraints-de-se-soigner-sur-le-continent_a94068.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7ae51fee0ad4274d3",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e78174970be4ec13aa0ffb",
+   "titre": "Le maire de Bastia entend maintenir la délibération sur le statut de résident malgré une demande de retrait de la préfète de Haute-Corse",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/Le-maire-de-Bastia-entend-maintenir-la-deliberation-sur-le-statut-de-resident-malgre-une-demande-de-retrait-de-la_a94069.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781b8ad94d2ebbf7ba0da",
+   "titre": "La Chambre régionale des comptes alerte sur la réduction des marges de manœuvre financières de la commune de Sisco",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/La-Chambre-regionale-des-comptes-alerte-sur-la-reduction-des-marges-de-manoeuvre-financieres-de-la-commune-de-Sisco_a94072.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2B281"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781bcbac3d1de2b0d3a8d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "430cf61fb4e781e89c94d93c4d5b5882",
+   "titre": "Autonomie de la Corse : Pour les nationalistes, la balle est dans le camp des Républicains",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-07",
+   "lien": "https://www.corsenetinfos.corsica/Autonomie-de-la-Corse-Pour-les-nationalistes-la-balle-est-dans-le-camp-des-Republicains_a94073.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "42fcf61fb4e7816187f8f09e34fa97cc",
    "titre": "U chjassu di a muntagnera di Caprunale riabilitatu : un patrimoniu pasturale è furestieru resu à u publicu",
