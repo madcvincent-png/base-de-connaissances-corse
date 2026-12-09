@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-08",
+  "exporteLe": "2026-12-09",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1766,
+   "articles": 1774,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1766,
+   "articles": 1774,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,145 @@
   }
  ],
  "articles": [
+  {
+   "id": "431cf61fb4e781ab935dc4bdc0bc03ac",
+   "titre": "Sessione strasurdinaria di l'Assemblea di Corsica di i 17 è 18 di dicembre di u 2026",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-09",
+   "lien": "https://www.isula.corsica/Sessione-strasurdinaria-di-l-Assemblea-di-Corsica-di-i-17-e-18-di-dicembre-di-u-2026_a6392.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "431cf61fb4e7815f9f1ae405530ff82c",
+   "titre": "Riunioni di a Cummissioni Permanenti di u 16 di dicembre di u 2026",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-09",
+   "lien": "https://www.isula.corsica/Riunioni-di-a-Cummissioni-Permanenti-di-u-16-di-dicembre-di-u-2026_a6394.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "431cf61fb4e7813d9981cd7527f1926f",
+   "titre": "« Décès de Noël Zicchina, figure de la CGT en Corse »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-08",
+   "lien": "https://www.corsicainfurmazione.org/2031511/deces-de-noel-zicchina-figure-de-la-cgt-en-corse/2026/",
+   "genre": "",
+   "rubrique": "Social",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "431cf61fb4e781818ddadd285417c7c9",
+   "titre": "« Autonomie : le PNC et Avanzemu retournent à l’Élysée malgré leurs réserves »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-08",
+   "lien": "https://www.corsicainfurmazione.org/2031530/autonomie-le-pnc-et-avanzemu-retournent-a-lelysee-malgre-leurs-reserves/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "431cf61fb4e781488cfad1f39297d68e",
+   "titre": "A Festa di a Nazione : une journée de transmission et de découverte pour les collégiens de Baleone",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/A-Festa-di-a-Nazione-une-journee-de-transmission-et-de-decouverte-pour-les-collegiens-de-Baleone_a94081.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "431cf61fb4e781c6aa1cdef5561d3986",
+   "titre": "L’ARS de Corse table sur l’installation de deux TEP Scan sur l’île d’ici 2028",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/L-ARS-de-Corse-table-sur-l-installation-de-deux-TEP-Scan-sur-l-ile-d-ici-2028_a94082.html",
+   "genre": "",
+   "rubrique": "Santé",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78136b475fe20239d08c7"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "431cf61fb4e7811bbb85f772009ce0d7",
+   "titre": "Bastia : « Histoire et mémoire d’une fête de la Nation »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/notes/Bastia-Histoire-et-memoire-d-une-fete-de-la-Nation_b98927201.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "431cf61fb4e781d4ab15e8e9ba22f4f1",
+   "titre": "Autonomie de la Corse : Macron réunit des élus corses pour une ultime tentative de compromis",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-08",
+   "lien": "https://www.corsenetinfos.corsica/Autonomie-de-la-Corse-Macron-reunit-des-elus-corses-pour-une-ultime-tentative-de-compromis_a94090.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "430cf61fb4e7817b8ffbc7d14d1e1942",
    "titre": "« Autonomie : le PNC et Avanzemu actent l’échec du dialogue »",
