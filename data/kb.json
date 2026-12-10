@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-09",
+  "exporteLe": "2026-12-10",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1774,
+   "articles": 1792,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1774,
+   "articles": 1792,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,326 @@
   }
  ],
  "articles": [
+  {
+   "id": "432cf61fb4e781dab119e1a92e1b613a",
+   "titre": "« Femu a Corsica aussi apporte son soutien à Olivier Sauli et Joseph Salasca »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-10",
+   "lien": "https://www.corsicainfurmazione.org/2031556/femu-a-corsica-aussi-apporte-son-soutien-a-olivier-sauli-et-joseph-salasca/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781c48e01ea4bed82477b",
+   "titre": "« Femu a Corsica appelle au dialogue pour maintenir la ferme aquacole Gloria Maris à I Sanguinari »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-10",
+   "lien": "https://www.corsicainfurmazione.org/2031558/femu-a-corsica-appelle-au-dialogue-pour-maintenir-la-ferme-aquacole-gloria-maris-a-i-sanguinari/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7819582ecdd75c34ddd42",
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781e9bb22e8a08754b068",
+   "titre": "« Réseaux numériques : le STC interpelle la Collectivité de Corse sur le choix du futur délégataire »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-10",
+   "lien": "https://www.corsicainfurmazione.org/2031569/reseaux-numeriques-le-stc-interpelle-la-collectivite-de-corse-sur-le-choix-du-futur-delegataire/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e7817eb487c42648e99f71",
+   "titre": "« I Salini : Nazione exige des garanties pour protéger les habitants face au projet de rénovation »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-10",
+   "lien": "https://www.corsicainfurmazione.org/2031570/i-salini-nazione-exige-des-garanties-pour-proteger-les-habitants-face-au-projet-de-renovation/2026/",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289",
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781f5b5afde008c0d14fe",
+   "titre": "Bastia - Le tunnel de nouveau fermé à la circulation de nuit jusqu’au vendredi 18 décembre",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-10",
+   "lien": "https://www.corsenetinfos.corsica/Bastia-Le-tunnel-de-nouveau-ferme-a-la-circulation-de-nuit-jusqu-au-vendredi-18-decembre_a94117.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781e3aaa3d7e99e1592cf",
+   "titre": "EN IMAGES - La traditionnelle messe des Corses rassemble plus de 1 700 personnes au Sacré-Cœur à Paris",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-10",
+   "lien": "https://www.corsenetinfos.corsica/EN-IMAGES-La-traditionnelle-messe-des-Corses-rassemble-plus-de-1-700-personnes-au-Sacre-Coeur-a-Paris_a94120.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781e5a295c96df24d7ae8",
+   "titre": "Rogliano - « A Festa di a luce » va illuminer le village.",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-10",
+   "lien": "https://www.corsenetinfos.corsica/Rogliano-A-Festa-di-a-luce-va-illuminer-le-village_a94097.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B261"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e7819fa8e4e4e93cead604",
+   "titre": "Orientation, formations, études : les lycéens ajacciens s'interrogent sur l’avenir",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-10",
+   "lien": "https://www.corsenetinfos.corsica/Orientation-formations-etudes-les-lyceens-ajacciens-s-interrogent-sur-l-avenir_a94121.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e7819d9afccaf01dc21eeb",
+   "titre": "Urbanisme : avec le « SCoT », le Sud Corse veut redonner des perspectives à ses hameaux",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-10",
+   "lien": "https://www.corsenetinfos.corsica/Urbanisme-avec-le-SCoT--le-Sud-Corse-veut-redonner-des-perspectives-a-ses-hameaux_a94122.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289",
+    "3f4cf61fb4e781bcbac3d1de2b0d3a8d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781368c15ffe87aace4ad",
+   "titre": "Volpajola : deux blessés dans un choc frontal sur la RT 20",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-10",
+   "lien": "https://www.corsenetinfos.corsica/Volpajola-deux-blesses-dans-un-choc-frontal-sur-la-RT-20_a94130.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B355"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781b99f6ddebd9aae45db",
+   "titre": "Réseaux numériques : le STC dénonce les « incohérences » de la Collectivité de Corse dans l’attribution des marchés publics",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-10",
+   "lien": "https://www.corsenetinfos.corsica/Reseaux-numeriques-le-STC-denonce-les-incoherences-de-la-Collectivite-de-Corse-dans-l-attribution-des-marches-publics_a94131.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e7816b8445cf10a45c1e2d",
+   "titre": "« Soutien à Olivier Sauli et Joseph Salasca : Core in Fronte dénonce de nouvelles convocations »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-09",
+   "lien": "https://www.corsicainfurmazione.org/2031549/soutien-a-olivier-sauli-et-joseph-salasca-core-in-fronte-denonce-de-nouvelles-convocations/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781468b96d5c5a536c501",
+   "titre": "Autonomie de la Corse : Le président Macron reprend les choses en main",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-09",
+   "lien": "https://www.corsenetinfos.corsica/Autonomie-de-la-Corse-Le-president-Macron-reprend-les-choses-en-main_a94096.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e7814bbda6e3605196e60f",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e7812eb09ddc19cc121226",
+   "titre": "L’ARS Corse entend consolider l’offre de soins sur l’île tout en anticipant les besoins de demain",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-09",
+   "lien": "https://www.corsenetinfos.corsica/L-ARS-Corse-entend-consolider-l-offre-de-soins-sur-l-ile-tout-en-anticipant-les-besoins-de-demain_a94105.html",
+   "genre": "",
+   "rubrique": "Santé",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78136b475fe20239d08c7"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e7817e9944f2a26ca5b91f",
+   "titre": "Karaté - Jean-Roch Ettori sur le podium national, l’ACA Arts Martiaux confirme la qualité de sa formation",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-09",
+   "lien": "https://www.corsenetinfos.corsica/Karate-Jean-Roch-Ettori-sur-le-podium-national-l-ACA-Arts-Martiaux-confirme-la-qualite-de-sa-formation_a94083.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781a2bfddd6943b781194"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e781e88639cbfdd413deb7",
+   "titre": "Abattage sans étourdissement : l’OABA attaque 60 préfets en justice, dont ceux de Corse-du-Sud et de Haute-Corse",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-09",
+   "lien": "https://www.corsenetinfos.corsica/Abattage-sans-etourdissement-l-OABA-attaque-60-prefets-en-justice-dont-ceux-de-Corse-du-Sud-et-de-Haute-Corse_a94092.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e78168aa66f1add49cec76",
+   "titre": "Prix du carburant en Corse : le collectif contre la cherté des carburants maintient la pression sur l'État",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-09",
+   "lien": "https://www.corsenetinfos.corsica/Prix-du-carburant-en-Corse-le-collectif-contre-la-cherte-des-carburants-maintient-la-pression-sur-l-Etat_a94108.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b8af33e06816708d9d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "432cf61fb4e7811592abf5d1b74d35fe",
+   "titre": "Patrizia Gattaceca et Patrizia Poli lauréates du Grand Prix-Prix des Langues Régionales de l'UNAC 2026",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-09",
+   "lien": "https://www.corsenetinfos.corsica/Patrizia-Gattaceca-et-Patrizia-Poli-laureates-du-Grand-Prix-Prix-des-Langues-Regionales-de-l-UNAC-2026_a94101.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "431cf61fb4e781ab935dc4bdc0bc03ac",
    "titre": "Sessione strasurdinaria di l'Assemblea di Corsica di i 17 è 18 di dicembre di u 2026",
