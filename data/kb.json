@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-11",
+  "exporteLe": "2026-12-12",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1793,
+   "articles": 1811,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1793,
+   "articles": 1811,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,323 @@
   }
  ],
  "articles": [
+  {
+   "id": "434cf61fb4e78146896dee9ca3108225",
+   "titre": "À Ajaccio, deux clubs d’arts martiaux se mobilisent au profit de La Marie-Do",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-deux-clubs-d-arts-martiaux-se-mobilisent-au-profit-de-La-Marie-Do_a94153.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781a2bfddd6943b781194"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781848d4cd268f24f1509",
+   "titre": "« Le poète des Agriates » de Maxence Fermine, un hommage à Georges Solier, « L’ermite du Lotu »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/Le-poete-des-Agriates-de-Maxence-Fermine-un-hommage-a-Georges-Solier-L-ermite-du-Lotu_a93780.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781a2bfddd6943b781194"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e7816296c2cc48d59a6cfe",
+   "titre": "Autonomie : « oui, mais ce sera extrêmement difficile » pour le PNC",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/Autonomie-oui-mais-ce-sera-extremement-difficile-pour-le-PNC_a94158.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781d4ab4cccf8ca959cc6",
+   "titre": "Ajaccio - Un homme de 29 ans meurt noyé après un accident de surf à Capo di Feno",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-Un-homme-de-29-ans-meurt-noye-apres-un-accident-de-surf-a-Capo-di-Feno_a94159.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781c19fcbf047f5efec7f",
+   "titre": "Ligue 3 : face à Valenciennes (1-1), le Sporting laisse Furiani sur sa faim pour la dernière de l’année",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/Ligue-3-face-a-Valenciennes-1-1--le-Sporting-laisse-Furiani-sur-sa-faim-pour-la-derniere-de-l-annee_a94160.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [
+    "2B120"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7817e9ad3fbd6f955cce0"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e78186825ae1bfdd198db3",
+   "titre": "EDF Corse renouvelle son soutien à l’association INSEME avec un mécénat de 12 000 euros",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/EDF-Corse-renouvelle-son-soutien-a-l-association-INSEME-avec-un-mecenat-de-12-000-euros_a94084.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78147baa0fa79d06de179"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e7815eb27dda1fa9627878",
+   "titre": "La Napo Hybrid Race, une nouvelle compétition inspirée de l’HYROX débarque à Ajaccio",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/La-Napo-Hybrid-Race-une-nouvelle-competition-inspiree-de-l-HYROX-debarque-a-Ajaccio_a93874.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e7816496d9cc0ebab24cbf",
+   "titre": "« À l’Assemblée de Corse, le C.A.R lance une grève de la faim pour dénoncer l’éloignement des prisonniers politiques »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-12",
+   "lien": "https://www.corsicainfurmazione.org/2022609/a-lassemblee-de-corse-le-c-a-r-lance-une-greve-de-la-faim-pour-denoncer-leloignement-des-prisonniers-politiques/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781758279e5c25341aebb",
+   "titre": "« Élections professionnelles : le STC réalise une large série de victoires »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-11",
+   "lien": "https://www.corsicainfurmazione.org/2031585/elections-professionnelles-le-stc-realise-une-large-serie-de-victoires/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781c3bdf4c87ad0496fcd",
+   "titre": "Revue de presse – « Explosion dans une résidence à Belgodère »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-11",
+   "lien": "https://www.corsicainfurmazione.org/2031599/revue-de-presse-explosion-dans-une-residence-a-belgodere/2026/",
+   "genre": "",
+   "rubrique": "Faits divers",
+   "lieux": [],
+   "communes": [
+    "2B034"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781939d0dcce05e74be96",
+   "titre": "« École maternelle Sandreschi : Scola Corsa et le STC Educazione apportent leur soutien à l’équipe éducative »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-11",
+   "lien": "https://www.corsicainfurmazione.org/2031603/ecole-maternelle-sandreschi-scola-corsa-et-le-stc-educazione-apportent-leur-soutien-a-lequipe-educative/2026/",
+   "genre": "",
+   "rubrique": "Langue corse",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78171862ff05c4402c71a",
+    "3f4cf61fb4e781ed9727e1f2ced79ac9"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781da8023e185362f967f",
+   "titre": "« Deux TEP-scans en Corse en 2028 : Fà Populu Inseme salue une avancée pour l’accès aux soins »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-11",
+   "lien": "https://www.corsicainfurmazione.org/2031609/deux-tep-scans-en-corse-en-2028-fa-populu-inseme-salue-une-avancee-pour-lacces-aux-soins/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781c782b3c30486102c0d",
+   "titre": "GCC : cinq personnes renvoyées en procès à Paris, après quatre années d’enquête sur les actions clandestines en Corse",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-11",
+   "lien": "https://www.corsicainfurmazione.org/2031616/gcc-cinq-personnes-renvoyees-en-proces-a-paris-apres-quatre-annees-denquete-sur-les-actions-clandestines-en-corse/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781989decd5d866cf006d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e78134b763fb3271020afe",
+   "titre": "Ligue 3 – SC Bastia-Valenciennes : Printant veut « retrouver le goût de la victoire »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-11",
+   "lien": "https://www.corsenetinfos.corsica/Ligue-3-SC-Bastia-Valenciennes-Printant-veut-retrouver-le-gout-de-la-victoire_a94137.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7817e9ad3fbd6f955cce0"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e7812099c4e95be18db181",
+   "titre": "Biguglia : Une femme blessée dans un accident de la circulation",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-11",
+   "lien": "https://www.corsenetinfos.corsica/Biguglia-Une-femme-blessee-dans-un-accident-de-la-circulation_a94141.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2B037"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e78140a19ff685bb454139",
+   "titre": "À Corte, le Conservatoire Henri Tomasi inaugure sa troisième antenne",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-11",
+   "lien": "https://www.corsenetinfos.corsica/notes/A-Corte-le-Conservatoire-Henri-Tomasi-inaugure-sa-troisieme-antenne_b98965791.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B096"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e781edae28f026f0d86360",
+   "titre": "Ile-Rousse : La restauration du site de La Pietra doublement récompensée aux Victoires du Paysage 2026",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-11",
+   "lien": "https://www.corsenetinfos.corsica/Ile-Rousse-La-restauration-du-site-de-La-Pietra-doublement-recompensee-aux-Victoires-du-Paysage-2026_a94147.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "434cf61fb4e7818fa82ae7ab61e7e018",
+   "titre": "Destructions en Corse revendiquées par le GCC : cinq personnes renvoyées en procès à Paris",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-11",
+   "lien": "https://www.corsenetinfos.corsica/Destructions-en-Corse-revendiquees-par-le-GCC-cinq-personnes-renvoyees-en-proces-a-Paris_a94151.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781989decd5d866cf006d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "433cf61fb4e781c7937ad1aa286e9931",
    "titre": "Miss Corse : « C'est un honneur de représenter mon île », confie Satine Nomary à quelques jours de l'élection",
