@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-12",
+  "exporteLe": "2026-12-13",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1811,
+   "articles": 1813,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1811,
+   "articles": 1813,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,38 @@
   }
  ],
  "articles": [
+  {
+   "id": "435cf61fb4e781ed96d8e716e351379f",
+   "titre": "Spassighjata Bunifazinca - Susini et Casadesus au palmarès de la nouvelle version",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-13",
+   "lien": "https://www.corsenetinfos.corsica/Spassighjata-Bunifazinca-Susini-et-Casadesus-au-palmares-de-la-nouvelle-version_a94166.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "435cf61fb4e7810eb6d4e620fea82ae9",
+   "titre": "Miss France 2027 : l’aventure s’est arrêtée pour Satine Nomary, Miss Corse",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-12",
+   "lien": "https://www.corsenetinfos.corsica/Miss-France-2027-l-aventure-s-est-arretee-pour-Satine-Nomary-Miss-Corse_a94169.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "434cf61fb4e78146896dee9ca3108225",
    "titre": "À Ajaccio, deux clubs d’arts martiaux se mobilisent au profit de La Marie-Do",
