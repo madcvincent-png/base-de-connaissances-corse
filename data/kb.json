@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-13",
+  "exporteLe": "2026-12-14",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1813,
+   "articles": 1822,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1813,
+   "articles": 1822,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,160 @@
   }
  ],
  "articles": [
+  {
+   "id": "436cf61fb4e78129bab8f4bda385affe",
+   "titre": "« Autonomie : le PNC maintient le cap malgré les incertitudes »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-14",
+   "lien": "https://www.corsicainfurmazione.org/2031675/autonomie-le-pnc-maintient-le-cap-malgre-les-incertitudes/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e7818e8a29c50493869f7a",
+   "titre": "Figari - \"L'immortel\" Olivier Sisti grièvement blessé dans une septième tentative d'assassinat",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-14",
+   "lien": "https://www.corsenetinfos.corsica/Figari-L-immortel-Olivier-Sisti-grievement-blesse-dans-une-septieme-tentative-d-assassinat_a94183.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2A114"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e7812ca7bed49cffab3349",
+   "titre": "[In mimoria] Edmond Simeoni « Tamant’omu, Tamanta Strada » + #Photos de 1972 à 2018 + #Vidéos – #Corse",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-14",
+   "lien": "https://www.corsicainfurmazione.org/1987358/corse-in-mimoria-edmond-simeoni-tamantomu-tamanta-strada-photos-de-1972-a-2018-videos/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e78199a986d825367fe70a",
+   "titre": "« Convocations de militants de Core in Fronte : le PNC apporte son soutien à Olivier Sauli et Joseph Salasca »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-13",
+   "lien": "https://www.corsicainfurmazione.org/2031652/convocations-de-militants-de-core-in-fronte-le-pnc-apporte-son-soutien-a-olivier-sauli-et-joseph-salasca/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e78157b688d2421c563a1f",
+   "titre": "« Retour de Carles Puigdemont en Catalogne : Femu a Corsica réaffirme son soutien au peuple catalan »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-13",
+   "lien": "https://www.corsicainfurmazione.org/2031654/retour-de-carles-puigdemont-en-catalogne-femu-a-corsica-reaffirme-son-soutien-au-peuple-catalan/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e78163b703ccc56dc1ead9",
+   "titre": "À Petra Nera, les anciens du Sporting ont toujours le cœur bleu",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-13",
+   "lien": "https://www.corsenetinfos.corsica/A-Petra-Nera-les-anciens-du-Sporting-ont-toujours-le-coeur-bleu_a94167.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7817e9ad3fbd6f955cce0"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e781448c34d702e14242dc",
+   "titre": "À Petreto-Bicchisano, un premier marché de Noël porté par une belle dynamique des bénévoles",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-13",
+   "lien": "https://www.corsenetinfos.corsica/A-Petreto-Bicchisano-un-premier-marche-de-Noel-porte-par-une-belle-dynamique-des-benevoles_a94149.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2A211"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e781e1a6cfcb76f7a301fa",
+   "titre": "Outre la règle d'or, Macron réfléchirait à une réforme constitutionnelle avec Corse et nomination des procureurs",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-13",
+   "lien": "https://www.corsenetinfos.corsica/Outre-la-regle-d-or-Macron-reflechirait-a-une-reforme-constitutionnelle-avec-Corse-et-nomination-des-procureurs_a94175.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "436cf61fb4e781cfb12dd09655ae93fc",
+   "titre": "Football Grand Sud - Le Sud FC plus que jamais dans le sillage de l'ACA",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-13",
+   "lien": "https://www.corsenetinfos.corsica/Football-Grand-Sud-Le-Sud-FC-plus-que-jamais-dans-le-sillage-de-l-ACA_a94176.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781a2bfddd6943b781194"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "435cf61fb4e781ed96d8e716e351379f",
    "titre": "Spassighjata Bunifazinca - Susini et Casadesus au palmarès de la nouvelle version",
