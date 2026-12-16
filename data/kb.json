@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-14",
+  "exporteLe": "2026-12-16",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1822,
+   "articles": 1830,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1822,
+   "articles": 1830,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,150 @@
   }
  ],
  "articles": [
+  {
+   "id": "437cf61fb4e7819c8181cdd55210178d",
+   "titre": "Chjama à prugetti : Création de lotissements communaux destinés à la résidence principale",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-15",
+   "lien": "https://www.isula.corsica/Chjama-a-prugetti-Creation-de-lotissements-communaux-destines-a-la-residence-principale_a6405.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "437cf61fb4e7819abeeefd037aa93ca2",
+   "titre": "Chjama à prugetti : Acquisition et/ou réhabilitation de bâti ancien et patrimonial destiné à l'accession à la propriété",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-15",
+   "lien": "https://www.isula.corsica/Chjama-a-prugetti-Acquisition-et-ou-rehabilitation-de-bati-ancien-et-patrimonial-destine-a-l-accession-a-la-propriete_a6406.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "437cf61fb4e781169598fbf4759f1f40",
+   "titre": "Avis de participation du public : Projet de révision de la Programmation pluriannuelle de l'énergie (PPE) de Corse",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-15",
+   "lien": "https://www.isula.corsica/Avis-de-participation-du-public-Projet-de-revision-de-la-Programmation-pluriannuelle-de-l-energie-PPE-de-Corse_a6336.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78147baa0fa79d06de179",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "437cf61fb4e781b18887e1fab5081adc",
+   "titre": "« Ajaccio : majorité et opposition nationaliste ouvrent une réflexion commune sur le statut de résident »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-15",
+   "lien": "https://www.corsicainfurmazione.org/2031739/ajaccio-majorite-et-opposition-nationaliste-ouvrent-une-reflexion-commune-sur-le-statut-de-resident/2026/",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "437cf61fb4e781f39a95d1679222e9c8",
+   "titre": "La CAB vote la hausse de la taxe foncière : l’opposition met en garde contre le « ras-le-bol fiscal »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-15",
+   "lien": "https://www.corsenetinfos.corsica/La-CAB-vote-la-hausse-de-la-taxe-fonciere-l-opposition-met-en-garde-contre-le-ras-le-bol-fiscal_a94200.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "437cf61fb4e7811394bbd822287378d8",
+   "titre": "« Portivechju : rassemblement de soutien à Olivier Sauli, plusieurs organisations dénoncent la répression »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-14",
+   "lien": "https://www.corsicainfurmazione.org/2031681/portivechju-rassemblement-de-soutien-a-olivier-sauli-plusieurs-organisations-denoncent-la-repression/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "437cf61fb4e78180a92df26125869b44",
+   "titre": "Porto-Vecchio : Un bel élan de solidarité en faveur des sinistrés des inondations de novembre",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-14",
+   "lien": "https://www.corsenetinfos.corsica/Porto-Vecchio-Un-bel-elan-de-solidarite-en-faveur-des-sinistres-des-inondations-de-novembre_a94192.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2A247"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "437cf61fb4e78115ad37d12956e7852c",
+   "titre": "Inondations à Porto-Vecchio : le pont de Bala rouvrira « au printemps prochain »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-14",
+   "lien": "https://www.corsenetinfos.corsica/Inondations-a-Porto-Vecchio-le-pont-de-Bala-rouvrira-au-printemps-prochain_a94196.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A247"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "436cf61fb4e78129bab8f4bda385affe",
    "titre": "« Autonomie : le PNC maintient le cap malgré les incertitudes »",
