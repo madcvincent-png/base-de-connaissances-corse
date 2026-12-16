@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1830,
+   "articles": 1837,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1830,
+   "articles": 1837,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,134 @@
   }
  ],
  "articles": [
+  {
+   "id": "438cf61fb4e781a99416f64bf9e993dc",
+   "titre": "Cunferenza di a Ghjuventù : un annu dopu, a parolla di i giovani si traduce in atti",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-15",
+   "lien": "https://www.isula.corsica/Cunferenza-di-a-Ghjuventu-un-annu-dopu-a-parolla-di-i-giovani-si-traduce-in-atti_a6402.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781f28a80ce175d828cb9",
+   "titre": "Conférence sociale de Corse : des réponses concrètes à la vie chère et aux précarités",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-15",
+   "lien": "https://www.isula.corsica/Conference-sociale-de-Corse-des-reponses-concretes-a-la-vie-chere-et-aux-precarites_a6396.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e7810ba099d28c339e1607",
+   "titre": "Cumunicatu di stampa",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-15",
+   "lien": "https://www.isula.corsica/Cumunicatu-di-stampa_a6414.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781d7a043ebdb6b925878",
+   "titre": "À Ajaccio, majorité municipale et opposition nationaliste à la recherche d’un accord sur le statut de résident",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-15",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-majorite-municipale-et-opposition-nationaliste-a-la-recherche-d-un-accord-sur-le-statut-de-resident_a94207.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e7813891e0cfbd8bbf7c64",
+   "titre": "Borgo - Plus de 150 formations au salon de l’orientation « E Strade di l’Avvene »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-15",
+   "lien": "https://www.corsenetinfos.corsica/Borgo-Plus-de-150-formations-au-salon-de-l-orientation-E-Strade-di-l-Avvene_a94208.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B042"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e7813c9077d19e8dc41f54",
+   "titre": "Futur hôpital de Bastia : le conseil municipal lance une nouvelle étape foncière",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-15",
+   "lien": "https://www.corsenetinfos.corsica/Futur-hopital-de-Bastia-le-conseil-municipal-lance-une-nouvelle-etape-fonciere_a94213.html",
+   "genre": "",
+   "rubrique": "Santé",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e78136b475fe20239d08c7",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e7812ea954c6b5aff6234a",
+   "titre": "Acté par la Conférence sociale, le panier de produits essentiels à prix maîtrisés ne convainc pas tout le monde",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-15",
+   "lien": "https://www.corsenetinfos.corsica/Acte-par-la-Conference-sociale-le-panier-de-produits-essentiels-a-prix-maitrises-ne-convainc-pas-tout-le-monde_a94217.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "437cf61fb4e7819c8181cdd55210178d",
    "titre": "Chjama à prugetti : Création de lotissements communaux destinés à la résidence principale",
