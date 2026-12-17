@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-16",
+  "exporteLe": "2026-12-17",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1837,
+   "articles": 1853,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1837,
+   "articles": 1853,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,287 @@
   }
  ],
  "articles": [
+  {
+   "id": "438cf61fb4e7816ba4e1f716d3de5a28",
+   "titre": "Il y a 15 ans, un commando du FLNC « Union des Combattants » intervenait pendant la soirée « Natale Per I Patriotti » #Corse",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-17",
+   "lien": "https://www.corsicainfurmazione.org/1998233/il-y-a-10-ans-le-flnc-union-des-combattants-intervenait-pendant-la-soiree-natale-per-i-patriotti-corse/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781989decd5d866cf006d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e7816cbea2f94d43bf512a",
+   "titre": "La Corse et la Sardaigne entendent donner un nouvel élan à leur coopération",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/La-Corse-et-la-Sardaigne-entendent-donner-un-nouvel-elan-a-leur-cooperation_a94234.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781e6a000dc69d718f937",
+   "titre": "Jean-Félix Acquaviva : « Sans garantie de l’Etat, nous nous mobiliserons pour la dotation de continuité territoriale »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Jean-Felix-Acquaviva-Sans-garantie-de-l-Etat-nous-nous-mobiliserons-pour-la-dotation-de-continuite-territoriale_a94239.html",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78139b400cca70d44ea06",
+    "3f4cf61fb4e781b8af33e06816708d9d",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781a6ba2cdb9d3dc10860",
+   "titre": "Visita ufficiale in Corsica d’Alessandra Todde, Presidente di a Regione autònuma di Sardegna, u 16 di dicembre di u 2026",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-16",
+   "lien": "https://www.isula.corsica/Visita-ufficiale-in-Corsica-d-Alessandra-Todde-Presidente-di-a-Regione-autonuma-di-Sardegna-u-16-di-dicembre-di-u-2026_a6408.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e7813789d3cb5cd11b650e",
+   "titre": "L’Antenne de la Collectivité de Corse à Bruxelles : de 1996 à 2026, 30 ans au service de la Corse en Europe",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-16",
+   "lien": "https://www.isula.corsica/L-Antenne-de-la-Collectivite-de-Corse-a-Bruxelles-de-1996-a-2026-30-ans-au-service-de-la-Corse-en-Europe_a6418.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781bc83e3ea566bf925b4",
+   "titre": "« Continuité territoriale : la Collectivité de Corse dénonce une rallonge limitée à 20 millions d’euros et appelle à la mobilisation »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-16",
+   "lien": "https://www.corsicainfurmazione.org/2031764/continuite-territoriale-la-collectivite-de-corse-denonce-une-rallonge-limitee-a-20-millions-deuros-et-appelle-a-la-mobilisation/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781b6a058e8cde1c522e0",
+   "titre": "« Venue d’Alessandra Todde : les liaisons maritimes au cœur des attentes des indépendantistes »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-16",
+   "lien": "https://www.corsicainfurmazione.org/2031774/venue-dalessandra-todde-les-liaisons-maritimes-au-coeur-des-attentes-des-independantistes/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781168299f4d6a612dedf",
+   "titre": "« Continuité territoriale : Fà Populu Inseme soutient l’appel à la mobilisation de la Collectivité de Corse »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-16",
+   "lien": "https://www.corsicainfurmazione.org/2031775/continuite-territoriale-fa-populu-inseme-soutient-lappel-a-la-mobilisation-de-la-collectivite-de-corse/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781f9906ce3496a1ba3ca",
+   "titre": "Un médecin endocrinologue de Porto-Vecchio mis en examen pour agressions sexuelles",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Un-medecin-endocrinologue-de-Porto-Vecchio-mis-en-examen-pour-agressions-sexuelles_a94223.html",
+   "genre": "",
+   "rubrique": "Faits divers",
+   "lieux": [],
+   "communes": [
+    "2A247"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e78116b509c7efb747b0c5",
+   "titre": "« Natale per tutti » à Bastia : la distribution des colis de Noël a débuté",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Natale-per-tutti-a-Bastia-la-distribution-des-colis-de-Noel-a-debute_a94227.html",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781608322d23b1e90c949",
+   "titre": "Grippe : la Corse passe en phase de pré-épidémie à l’approche des fêtes",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Grippe-la-Corse-passe-en-phase-de-pre-epidemie-a-l-approche-des-fetes_a94232.html",
+   "genre": "",
+   "rubrique": "Santé",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78136b475fe20239d08c7"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e78116a580c5d7c7ea5b6c",
+   "titre": "Constitution : Larcher voit \"un chemin\" sur la Corse, moins sur la règle d'or",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Constitution-Larcher-voit-un-chemin-sur-la-Corse-moins-sur-la-regle-d-or_a94231.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781cfba49d771de5c4529",
+   "titre": "Gloria Maris : le devenir de la ferme aquacole s’invite au conseil municipal d’Ajaccio",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Gloria-Maris-le-devenir-de-la-ferme-aquacole-s-invite-au-conseil-municipal-d-Ajaccio_a94203.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7819582ecdd75c34ddd42"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e78184b212f36782e0b0cd",
+   "titre": "Tourisme - Avec 1,5 million de nuitées, le territoire bastiais confirme son attractivité en 2026",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Tourisme-Avec-15-million-de-nuitees-le-territoire-bastiais-confirme-son-attractivite-en-2026_a94235.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78138a9a5d5b1753c6f53"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e781709d9ace58cd0860c2",
+   "titre": "Stonde di Vita avec… Philippe Vignoli, pilote de l'avion sanitaire",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Stonde-di-Vita-avec-Philippe-Vignoli-pilote-de-l-avion-sanitaire_a94104.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "438cf61fb4e78161bb0ed1972c936c1b",
+   "titre": "Personnalité corse l'année 2026 : et si c'était Catherine Riera ?",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-16",
+   "lien": "https://www.corsenetinfos.corsica/Personnalite-corse-l-annee-2026-et-si-c-etait-Catherine-Riera_a94111.html",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a8c3dd45317c8adf7"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "438cf61fb4e781a99416f64bf9e993dc",
    "titre": "Cunferenza di a Ghjuventù : un annu dopu, a parolla di i giovani si traduce in atti",
