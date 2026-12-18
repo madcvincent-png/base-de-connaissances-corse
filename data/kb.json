@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-17",
+  "exporteLe": "2026-12-18",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1853,
+   "articles": 1872,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1853,
+   "articles": 1872,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,344 @@
   }
  ],
  "articles": [
+  {
+   "id": "43acf61fb4e7815ab70ce98a7cae7ba9",
+   "titre": "Revue de presse – « Air Corsica : après deux ans d’attente, Sulidarità obtient l’engagement d’une convention »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-18",
+   "lien": "https://www.corsicainfurmazione.org/2031832/revue-de-presse-air-corsica-apres-deux-ans-dattente-sulidarita-obtient-lengagement-dune-convention/2026/",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a8c3dd45317c8adf7",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43acf61fb4e78194b31eca0e2897d54e",
+   "titre": "« Infrastructures numériques : Nazione réclame des garanties pour l’emploi corse »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-18",
+   "lien": "https://www.corsicainfurmazione.org/2031833/infrastructures-numeriques-nazione-reclame-des-garanties-pour-lemploi-corse/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43acf61fb4e78166b9f1cd31f4d50208",
+   "titre": "« Corse : démographie, logement et langue au cœur des défis de l’île »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-18",
+   "lien": "https://www.corsicainfurmazione.org/2031834/corse-demographie-logement-et-langue-au-coeur-des-defis-de-lile/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43acf61fb4e781d58097f88d77aee54d",
+   "titre": "« Sécheresse en Corse : la FDSEA 2B brandit la menace d’une manifestation »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-18",
+   "lien": "https://www.corsicainfurmazione.org/2031837/secheresse-en-corse-la-fdsea-2b-brandit-la-menace-dune-manifestation/2026/",
+   "genre": "",
+   "rubrique": "Agriculture",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781f9aa39e51b64e4581c"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43acf61fb4e7818c9675c46518a55cf4",
+   "titre": "À Ajaccio, l’OPH veut transformer l’immeuble Bozzi en logements sociaux",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-18",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-l-OPH-veut-transformer-l-immeuble-Bozzi-en-logements-sociaux_a94187.html",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7815b90f5ce553ac62289"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43acf61fb4e7812aaacdd2c41ef81715",
+   "titre": "Il y a trois ans, le SIS 2B rendait un hommage solennel à Yann PINI",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-18",
+   "lien": "https://www.corsicainfurmazione.org/2022586/il-y-a-deux-ans-le-sis-2b-rendait-un-hommage-solennel-a-yann-pini/2026/",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e78138b609ddbcba28de04",
+   "titre": "Langue corse : L’Assemblée de Corse adopte à l’unanimité une nouvelle stratégie linguistique",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Langue-corse-L-Assemblee-de-Corse-adopte-a-l-unanimite-une-nouvelle-strategie-linguistique_a94264.html",
+   "genre": "",
+   "rubrique": "Langue corse",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78171862ff05c4402c71a",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e7810a876febee43af0d93",
+   "titre": "Dotation de continuité territoriale : L’Etat maintient finalement la rallonge de 60 millions d’euros",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Dotation-de-continuite-territoriale-L-Etat-maintient-finalement-la-rallonge-de-60-millions-d-euros_a94265.html",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78139b400cca70d44ea06",
+    "3f4cf61fb4e7814a8c3dd45317c8adf7",
+    "3f4cf61fb4e781b7ae51fee0ad4274d3",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e7815a9712cc2c5e43de17",
+   "titre": "Mossa Palatina veut inscrire la priorité régionale au cœur du projet d'autonomie de la Corse",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Mossa-Palatina-veut-inscrire-la-priorite-regionale-au-coeur-du-projet-d-autonomie-de-la-Corse_a94260.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e781aa8722d8318c242253",
+   "titre": "Cerimonia di premiazione di u Premiu Andria Fazi 2026, u 17 di dicembre in Aiacciu",
+   "source": "Autre",
+   "typeSource": "Document officiel / communiqué",
+   "date": "2026-12-17",
+   "lien": "https://www.isula.corsica/Cerimonia-di-premiazione-di-u-Premiu-Andria-Fazi-2026-u-17-di-dicembre-in-Aiacciu_a6397.html",
+   "genre": "",
+   "rubrique": "Langue corse",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78171862ff05c4402c71a",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e781dc918cf7d2aec9aa98",
+   "titre": "« La visite d’Éric Coquerel à Bastia ravive les critiques de l’organisation sur le statut de résident, le processus de Beauvau et l’autodétermination »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-17",
+   "lien": "https://www.corsicainfurmazione.org/2031803/la-visite-deric-coquerel-a-bastia-ravive-les-critiques-de-lorganisation-sur-le-statut-de-resident-le-processus-de-beauvau-et-lautodetermination/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e78102ba4ccc5973f81b69",
+   "titre": "« Le STC réclame un service territorial unique pour la Corse »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-17",
+   "lien": "https://www.corsicainfurmazione.org/2031802/le-stc-reclame-un-service-territorial-unique-pour-la-corse/2026/",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e78196afedc7eb7a399ea4",
+   "titre": "« Téléporté d’Ajaccio : le fiasco dénoncé par Core in Fronte »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-17",
+   "lien": "https://www.corsicainfurmazione.org/2031804/teleporte-dajaccio-le-fiasco-denonce-par-core-in-fronte/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e7814a80f5f9a4404cf2cf",
+   "titre": "« Air Corsica : Femu a Corsica prend sa défense »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-17",
+   "lien": "https://www.corsicainfurmazione.org/2031807/air-corsica-femu-a-corsica-prend-sa-defense/2026/",
+   "genre": "",
+   "rubrique": "Économie",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78138a9a5d5b1753c6f53",
+    "3f4cf61fb4e7814a8c3dd45317c8adf7",
+    "3f4cf61fb4e7814a910ae9719f470365",
+    "3f4cf61fb4e781109ff8c06781d03b98"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e78182994ce056e6e92b2c",
+   "titre": "Jean-Charles Martinelli : « Le rattachement à la Collectivité de Corse est la seule solution pour sauvegarder une Chambre de métiers forte »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Jean-Charles-Martinelli-Le-rattachement-a-la-Collectivite-de-Corse-est-la-seule-solution-pour-sauvegarder-une-Chambre-de_a94236.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7ae51fee0ad4274d3",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e781eab04ae767719ee3b6",
+   "titre": "Nanette Maupertuis : « La Corse a toute sa place dans le Pacte pour la Méditerranée »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Nanette-Maupertuis-La-Corse-a-toute-sa-place-dans-le-Pacte-pour-la-Mediterranee_a94240.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e781a1ad27e5032ba1f3ae",
+   "titre": "Ajaccio : Un ascenseur chute dans un immeuble du cours Napoléon, deux blessés",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-Un-ascenseur-chute-dans-un-immeuble-du-cours-Napoleon-deux-blesses_a94246.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e78177b755f10488fea5f6",
+   "titre": "Canale di Verde – Un homme de 58 ans perd la vie lors de travaux forestiers",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Canale-di-Verde-Un-homme-de-58-ans-perd-la-vie-lors-de-travaux-forestiers_a94248.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "439cf61fb4e7817ead9bebfaa764814a",
+   "titre": "Prisonniers politiques : Sulidarità demande le rétablissement de l'aide aux déplacements des familles, Air Corsica annonce une convention",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-17",
+   "lien": "https://www.corsenetinfos.corsica/Prisonniers-politiques-Sulidarita-demande-le-retablissement-de-l-aide-aux-deplacements-des-familles-Air-Corsica-annonce_a94250.html",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a8c3dd45317c8adf7",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "438cf61fb4e7816ba4e1f716d3de5a28",
    "titre": "Il y a 15 ans, un commando du FLNC « Union des Combattants » intervenait pendant la soirée « Natale Per I Patriotti » #Corse",
