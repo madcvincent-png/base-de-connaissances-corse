@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-20",
+  "exporteLe": "2026-12-21",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1891,
+   "articles": 1897,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1891,
+   "articles": 1897,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,116 @@
   }
  ],
  "articles": [
+  {
+   "id": "43ccf61fb4e78189a882d4f044c739bd",
+   "titre": "« Peuple corse : Core in Fronte remet la question démographique au centre du débat »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-20",
+   "lien": "https://www.corsicainfurmazione.org/2031911/peuple-corse-core-in-fronte-remet-la-question-demographique-au-centre-du-debat/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ccf61fb4e78160a30ddb58bad519a5",
+   "titre": "Téléthon 2026 - Pompiers de Ponte-Leccia et écoliers réunis pour une belle cause",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-20",
+   "lien": "https://www.corsenetinfos.corsica/Telethon-2026 -Pompiers-de-Ponte-Leccia-et-ecoliers-reunis-pour-une-belle-cause_a94305.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781a2bfddd6943b781194"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e781329bead714ed6048ef",
+   "titre": "Port Charles-Ornano à Ajaccio : la future gestion se dessine entre la Collectivité de Corse et la Ville",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-19",
+   "lien": "https://www.corsenetinfos.corsica/Port-Charles-Ornano-a-Ajaccio-la-future-gestion-se-dessine-entre-la-Collectivite-de-Corse-et-la-Ville_a94280.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ccf61fb4e781ebacaac0e31e7e76b7",
+   "titre": "Port Charles-Ornano à Ajaccio : la future gestion se dessine entre la Collectivité de Corse et la Ville",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-19",
+   "lien": "https://www.corsenetinfos.corsica/Port-Charles-Ornano-a-Ajaccio-la-future-gestion-se-dessine-entre-la-Collectivite-de-Corse-et-la-Ville_a94280.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ccf61fb4e781218c66c009c229f4da",
+   "titre": "Port Charles-Ornano à Ajaccio : la future gestion se dessine entre la Collectivité de Corse et la Ville",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-19",
+   "lien": "https://www.corsenetinfos.corsica/Port-Charles-Ornano-a-Ajaccio-la-future-gestion-se-dessine-entre-la-Collectivite-de-Corse-et-la-Ville_a94280.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ccf61fb4e7818ebb56c6f39c3f6ceb",
+   "titre": "Port Charles-Ornano à Ajaccio : la future gestion se dessine entre la Collectivité de Corse et la Ville",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-19",
+   "lien": "https://www.corsenetinfos.corsica/Port-Charles-Ornano-a-Ajaccio-la-future-gestion-se-dessine-entre-la-Collectivite-de-Corse-et-la-Ville_a94280.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "43ccf61fb4e781c4879af4d659fe1782",
    "titre": "Port Charles-Ornano à Ajaccio : la future gestion se dessine entre la Collectivité de Corse et la Ville",
