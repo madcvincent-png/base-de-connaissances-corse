@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-21",
+  "exporteLe": "2026-12-22",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1897,
+   "articles": 1910,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1897,
+   "articles": 1910,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7277,6 +7277,211 @@
  ],
  "articles": [
   {
+   "id": "43ecf61fb4e781b1a421ec4a55102570",
+   "titre": "« Air Corsica : Core in Fronte monte au front contre les appétits du Consortium »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-22",
+   "lien": "https://www.corsicainfurmazione.org/2031956/air-corsica-core-in-fronte-monte-au-front-contre-les-appetits-du-consortium/2026/",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a8c3dd45317c8adf7",
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ecf61fb4e78115960bcbf480e4777e",
+   "titre": "Kanaky : le FLNKS trace la route vers la pleine souveraineté et ferme la porte à Paris",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-22",
+   "lien": "https://www.corsicainfurmazione.org/2031957/kanaky-le-flnks-trace-la-route-vers-la-pleine-souverainete-et-ferme-la-porte-a-paris/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ecf61fb4e7812fa375fac19e0608bb",
+   "titre": "A màghjina - À mezu à un celu di focu",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-22",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-A-mezu-a-un-celu-di-focu_a94324.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e7814aa07ff0d24a832162",
+   "titre": "« STC : malgré le vote, la lutte continue pour l’emploi et la souveraineté numérique »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-21",
+   "lien": "https://www.corsicainfurmazione.org/2031945/stc-malgre-le-vote-la-lutte-continue-pour-lemploi-et-la-souverainete-numerique/2026/",
+   "genre": "",
+   "rubrique": "Social",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e781499beec3d1425ac9c6",
+   "titre": "« Continuité territoriale : Josepha Giacometti Piredda appelle la Corse à sortir de la dépendance »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-21",
+   "lien": "https://www.corsicainfurmazione.org/2031951/continuite-territoriale-josepha-giacometti-piredda-appelle-la-corse-a-sortir-de-la-dependance/2026/",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a8c3dd45317c8adf7",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e78127ab05de52a29fdbd6",
+   "titre": "Routes de Corse : près de la moitié des dépenses concentrées sur une dizaine d’entreprises",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-21",
+   "lien": "https://www.corsenetinfos.corsica/Routes-de-Corse-pres-de-la-moitie-des-depenses-concentrees-sur-une-dizaine-d-entreprises_a94317.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e78122861acadb0dfef40b",
+   "titre": "Le Lions Club Santa Manza célèbre six décennies d'engagement",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-21",
+   "lien": "https://www.corsenetinfos.corsica/Le-Lions-Club-Santa-Manza-celebre-six-decennies-d-engagement_a94211.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e7814ca586e2e9659b5994",
+   "titre": "La compagnie aérienne Vueling relance sa liaison directe entre Bastia et Barcelone pour l’été 2027",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-21",
+   "lien": "https://www.corsenetinfos.corsica/La-compagnie-aerienne-Vueling-relance-sa-liaison-directe-entre-Bastia-et-Barcelone-pour-l-ete-2027_a94277.html",
+   "genre": "",
+   "rubrique": "Justice",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e7817ab5f2d227e76de79c",
+   "titre": "Réveillon de Noël à Bastia : riverains et municipalité s'opposent sur les animations musicales",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-21",
+   "lien": "https://www.corsenetinfos.corsica/Reveillon-de-Noel-a-Bastia-riverains-et-municipalite-s-opposent-sur-les-animations-musicales_a94321.html",
+   "genre": "",
+   "rubrique": "Langue corse",
+   "lieux": [],
+   "communes": [
+    "2B033"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e78171862ff05c4402c71a",
+    "3f4cf61fb4e781bcbac3d1de2b0d3a8d"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e78151a811ed3c20e1b12d",
+   "titre": "Le chantier de la construction de la future centrale du Ricantu relance le débat sur la préférence locale",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-21",
+   "lien": "https://www.corsenetinfos.corsica/Le-chantier-de-la-construction-de-la-future-centrale-du-Ricantu-relance-le-debat-sur-la-preference-locale_a94263.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e78106afa0c466f3ffd0b7",
+   "titre": "« 2027-2028 : le PNC entre en campagne – Pas d’alliance contre l’autonomie »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-21",
+   "lien": "https://www.corsicainfurmazione.org/2031919/2027-2028-le-pnc-entre-en-campagne-pas-dalliance-contre-lautonomie/2026/",
+   "genre": "",
+   "rubrique": "Politique",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814a910ae9719f470365"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e7815796a1ce2401ff1395",
+   "titre": "« Kanaky : le FLNKS réaffirme que la souveraineté ne se négocie pas »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-21",
+   "lien": "https://www.corsicainfurmazione.org/2031918/kanaky-le-flnks-reaffirme-que-la-souverainete-ne-se-negocie-pas/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
    "id": "43ccf61fb4e78189a882d4f044c739bd",
    "titre": "« Peuple corse : Core in Fronte remet la question démographique au centre du débat »",
    "source": "Autre",
@@ -7306,6 +7511,25 @@
    "communes": [],
    "dossiers": [
     "3f4cf61fb4e781a2bfddd6943b781194"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43dcf61fb4e78182a20bc850e04af04a",
+   "titre": "Port Charles-Ornano à Ajaccio : la future gestion se dessine entre la Collectivité de Corse et la Ville",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-19",
+   "lien": "https://www.corsenetinfos.corsica/Port-Charles-Ornano-a-Ajaccio-la-future-gestion-se-dessine-entre-la-Collectivite-de-Corse-et-la-Ville_a94280.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
    ],
    "personnes": [],
    "traitement": "À dépouiller"
