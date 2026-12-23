@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-22",
+  "exporteLe": "2026-12-23",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1910,
+   "articles": 1913,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1910,
+   "articles": 1913,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,61 @@
   }
  ],
  "articles": [
+  {
+   "id": "43ecf61fb4e781ada4d2df02bc06111b",
+   "titre": "« La section STC de la Collectivité de Corse associe son succès aux élections professionnelles à un message de solidarité envers Ghjuvan Battista Pieri, Stéphane Ori et les prisonniers corses »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-22",
+   "lien": "https://www.corsicainfurmazione.org/2031969/la-section-stc-de-la-collectivite-de-corse-associe-son-succes-aux-elections-professionnelles-a-un-message-de-solidarite-envers-ghjuvan-battista-pieri-stephane-ori-et-les-prisonniers-corses/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ecf61fb4e7816eafe8f4b7399bba56",
+   "titre": "« STC Orange, corsisation des emplois, données : Josepha Giacometti Piredda conteste le choix de l’Exécutif »",
+   "source": "Autre",
+   "typeSource": "Presse d'opinion",
+   "date": "2026-12-22",
+   "lien": "https://www.corsicainfurmazione.org/2031975/stc-orange-corsisation-des-emplois-donnees-josepha-giacometti-piredda-conteste-le-choix-de-lexecutif/2026/",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9",
+    "3f4cf61fb4e781b7b74ad59c7c78afdb"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43ecf61fb4e781bdb93cf265ed5d948d",
+   "titre": "Alexandre Farina : « Je ne souhaite pas qu’Ajaccio devienne, demain, une grande ville de 100 000 habitants »",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-22",
+   "lien": "https://www.corsenetinfos.corsica/Alexandre-Farina-Je-ne-souhaite-pas-qu-Ajaccio-devienne-demain-une-grande-ville-de-100-000-habitants_a94314.html",
+   "genre": "",
+   "rubrique": "Institutions",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [
+    "3f4cf61fb4e7814bbda6e3605196e60f"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "43ecf61fb4e781b1a421ec4a55102570",
    "titre": "« Air Corsica : Core in Fronte monte au front contre les appétits du Consortium »",
