@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-23",
+  "exporteLe": "2026-12-24",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1913,
+   "articles": 1915,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1913,
+   "articles": 1915,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,40 @@
   }
  ],
  "articles": [
+  {
+   "id": "43fcf61fb4e7819bb45cc71e2a0e6f98",
+   "titre": "À Ajaccio, une carte monumentale de la Corse pour rendre hommage aux sapeurs-pompiers",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-23",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-une-carte-monumentale-de-la-Corse-pour-rendre-hommage-aux-sapeurs-pompiers_a94340.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2A004"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "43fcf61fb4e781138b89ecd31dc5a571",
+   "titre": "Solaro : un homme en urgence absolue après un accident sur la RT 10",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-23",
+   "lien": "https://www.corsenetinfos.corsica/Solaro-un-homme-en-urgence-absolue-apres-un-accident-sur-la-RT-10_a94344.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [
+    "2B283"
+   ],
+   "dossiers": [],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "43ecf61fb4e781ada4d2df02bc06111b",
    "titre": "« La section STC de la Collectivité de Corse associe son succès aux élections professionnelles à un message de solidarité envers Ghjuvan Battista Pieri, Stéphane Ori et les prisonniers corses »",
