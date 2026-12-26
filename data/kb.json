@@ -1,7 +1,7 @@
 {
  "meta": {
   "profil": "public",
-  "exporteLe": "2026-12-25",
+  "exporteLe": "2026-12-26",
   "compteurs": {
    "communes": 360,
    "faits": 42,
@@ -9,7 +9,7 @@
    "roles": 6,
    "personnes": 94,
    "dossiers": 59,
-   "articles": 1916,
+   "articles": 1920,
    "notes": 5,
    "documents": 32,
    "drones": 198
@@ -21,7 +21,7 @@
    "roles": 11,
    "personnes": 272,
    "dossiers": 92,
-   "articles": 1916,
+   "articles": 1920,
    "notes": 14,
    "documents": 32,
    "drones": 198
@@ -7276,6 +7276,74 @@
   }
  ],
  "articles": [
+  {
+   "id": "441cf61fb4e78101adabfc49140e1d3d",
+   "titre": "Réforme des IRA : l'avenir du site bastiais suscite des inquiétudes",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-25",
+   "lien": "https://www.corsenetinfos.corsica/Reforme-des-IRA-l-avenir-du-site-bastiais-suscite-des-inquietudes_a94350.html",
+   "genre": "",
+   "rubrique": "Social",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e781ed9727e1f2ced79ac9"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "441cf61fb4e78126939bc5bcc18bd4ba",
+   "titre": "Padel : la Corse et la Sardaigne vont s’affronter lors des premières Islands Series",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-25",
+   "lien": "https://www.corsenetinfos.corsica/Padel-la-Corse-et-la-Sardaigne-vont-s-affronter-lors-des-premieres-Islands-Series_a94365.html",
+   "genre": "",
+   "rubrique": "Sports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7817e9ad3fbd6f955cce0"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "441cf61fb4e78150b18ef6533f94097a",
+   "titre": "A màghjina - A dulcezza di Natale à i Sanguinari",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-25",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-A-dulcezza-di-Natale-a-i-Sanguinari_a94362.html",
+   "genre": "",
+   "rubrique": "Environnement",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e7819582ecdd75c34ddd42"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
+  {
+   "id": "441cf61fb4e781d892ebe660ac05fc0d",
+   "titre": "Corsica Ferries confie aux étudiants corses le défi du navire interactif",
+   "source": "Corse Net Infos",
+   "typeSource": "Site d'information",
+   "date": "2026-12-24",
+   "lien": "https://www.corsenetinfos.corsica/Corsica-Ferries-confie-aux-etudiants-corses-le-defi-du-navire-interactif_a94333.html",
+   "genre": "",
+   "rubrique": "Transports",
+   "lieux": [],
+   "communes": [],
+   "dossiers": [
+    "3f4cf61fb4e78139b400cca70d44ea06"
+   ],
+   "personnes": [],
+   "traitement": "À dépouiller"
+  },
   {
    "id": "440cf61fb4e781d3b6a1ff1fa09a4284",
    "titre": "À Ajaccio, Alexandra Bibikov habille les chiens et rêve d’un concours d’élégance canine",
